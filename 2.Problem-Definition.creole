@@ -1,0 +1,22 @@
+| No. | Questions | Answers | Objective | Function | Constraint |
+|-----|------------|----------|------------|-----------|-------------|
+| 1 | What should be the budget of the project? | Around ₹4000–₹6000 |  |  | ✓ |
+| 2 | What should be the size of the bot? | Compact enough to fit on an A4 sheet workspace |  |  | ✓ |
+| 3 | What should be the design of the bot? | A stable base with precise motor control and pen holder | ✓ |  |  |
+| 4 | What should the bot be able to perform? | It should draw geometric patterns and artistic designs accurately |  | ✓ |  |
+| 5 | What should be the accuracy of the drawing? | Minimum deviation, accurate within ±2 mm |  |  | ✓ |
+| 6 | How should the pen movement be controlled? | Through programmed servo or stepper motors |  | ✓ |  |
+| 7 | What should be the power source? | Low voltage DC supply (≤ 12V) |  |  | ✓ |
+| 8 | Should the machine be portable? | Yes, lightweight and easy to carry | ✓ |  |  |
+| 9 | What type of material should be used? | Lightweight and durable materials like acrylic or aluminum |  |  | ✓ |
+| 10 | How should the drawing surface be? | Flat and smooth for consistent pattern output |  |  | ✓ |
+| 11 | How should the bot generate different patterns? | By programming predefined and random motion sequences |  | ✓ |  |
+| 12 | What should be the motion of the system? | Smooth, precise, and coordinated in all directions | ✓ |  |  |
+| 13 | How should the bot be programmed? | Using microcontroller (e.g., Arduino) with G-code or coordinate inputs |  | ✓ |  |
+| 14 | What special feature can make it more interesting? | Ability to store and repeat multiple patterns | ✓ |  |  |
+| 15 | What should be the noise level? | Should operate quietly |  |  | ✓ |
+| 16 | What should be the speed of drawing? | Moderate — enough to balance accuracy and time |  |  | ✓ |
+| 17 | Should the bot lift and place the pen automatically? | Yes, using a servo mechanism |  | ✓ |  |
+| 18 | What kind of interface should it have? | Simple software or app interface for pattern selection | ✓ |  |  |
+| 19 | What should be the power limitation? | Operate safely below 12V DC |  |  | ✓ |
+| 20 | What should be the maintenance requirement? | Easy to maintain and replace pen tips | ✓ |  |  |
