@@ -4,7 +4,6 @@
 
 
 | Sl. No | Name                   | SRN            | Roll No. |
-
 |   1    | Amish Kulkarni         | 01fe22bec099   |   748    |
 |   2    | Ujwal Shanbhag         | 01fe22bec100   |   749    |
 |   3    | Tarun Siddapagoudra    | 01fe22bcs015   |   715    |
