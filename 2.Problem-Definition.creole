@@ -1,3 +1,7 @@
+1.Need statement
+
+
+
 | No. | Questions | Answers | Objective | Function | Constraint |
 | 1 | What should be the budget of the project? | Around ₹4000–₹6000 |  |  | ✓ |
 | 2 | What should be the size of the bot? | Compact enough to fit on an A4 sheet workspace |  |  | ✓ |
@@ -19,3 +23,17 @@
 | 18 | What kind of interface should it have? | Simple software or app interface for pattern selection | ✓ |  |  |
 | 19 | What should be the power limitation? | Operate safely below 12V DC |  |  | ✓ |
 | 20 | What should be the maintenance requirement? | Easy to maintain and replace pen tips | ✓ |  |  |
+
+
+
+
+
+
+
+
+Promblem definition
+The pattern drawing bot is a simple robot designed to draw different shapes and patterns on paper automatically. It works using small motors and a controller (like an arduino) that moves a pen smoothly in different directions. The bot will be small enough to draw  on an A4 sheet, lightweight, and easy to carry. It will use a low voltage power supply (less than 12V) and be made from strong but light materials like acrylic or aluminium. The bot will be able to lift and place the pen, draw patterns neatly , and even repeat saved designs. It will be quiet while working and easy to assemble, use, and maintain. Overall, this project will help show how machines can combine creativity and automation to draw beautiful patterns accurately and efficiently.			
+			
+			
+			
+			
