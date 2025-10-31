@@ -5,4 +5,4 @@
 |   2    | Paavani Nevade         | 01fe25bbt028   |   2628   |
 |   3    | Akshay Adarakatti      | 01fe25bbt045   |   2645   |
 |   4    | Tejashwini Badiger     | 01fe25bbt041   |   2641   |
-|   5    | Shravani Vishwakarma   | 01fe25bbt022   |   2622   |
+|   5    | Shravani Vishwakarma   | 01fe25bbt022   |  2622   |
