@@ -27,3 +27,12 @@
 | 13     | USB Cable                   | Micro USB for ESP32    | —                         | 1   |
 | 14     | Pen / Marker                | Consumable             | —                         | 1   |
 
+# 2D Diagram #
+![WhatsApp Image 2025-12-05 at 10 11 27_8d385aed](https://github.com/user-attachments/assets/4ea4cae5-1a59-4697-97ae-9614ace5c6d8)
+
+
+
+![WhatsApp Image 2025-12-05 at 10 11 26_3fa6a4f9](https://github.com/user-attachments/assets/49314dc4-6774-4dfa-bad0-5a14e98c7b13)
+
+
+
